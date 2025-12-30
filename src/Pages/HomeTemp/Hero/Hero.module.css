@@ -1,0 +1,52 @@
+.box1 {
+    width: 400px;
+    height: 400px;
+    padding: 30px;
+    margin: 5px;
+    text-align: center;
+    font-size: 50px;
+    font-family: 'felix_titlingregular';
+    color: rgba(0, 0, 0, 0.533);
+    border: none;
+}
+.box1:hover {
+    transform: scale(1.05);
+    box-shadow: 3px 3px 10px rgba(0, 0, 0, 0.7);
+    transition: all 0.2s ease-in-out;
+}
+
+.wom {
+    background: url('../../../assets/images/w1.png');
+    background-color: #F27474;
+    background-size: cover;
+}
+.chi {
+    background: url('../../../assets/images/children.png');
+    background-color: #F27474;
+    background-size: cover;
+}
+.shi {
+    background: url('../../../assets/images/shirt2.png');
+    background-color: #F27474;
+    background-size: cover;
+}
+
+.modalOverlay {
+    /* Position the overlay to cover the entire viewport */
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    
+    /* The darkening effect: black background with 50% opacity */
+    background-color: rgba(0, 0, 0, 0.5); 
+    
+    /* Center the pop-up content */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  
+    /* Ensure the overlay is above other content */
+    z-index: 29;
+  }

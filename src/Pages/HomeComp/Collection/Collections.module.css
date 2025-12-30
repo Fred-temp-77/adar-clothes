@@ -1,0 +1,39 @@
+/* Categories */
+.categories {
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    /* margin: 0px 0px 150px 0px; */
+}
+.cat_box {
+    position: relative;
+    background-color: #944F4D;
+    width: 400px;
+    min-height: 200px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    box-shadow: -7px 7px black;
+    font-size: 45px;
+}
+.cat_box:hover {
+    background-color: #665D43;
+    font-size: 60px;
+    transition: 0.4s ease;
+}
+.cat_img {
+    width: auto;
+    height: 200px;
+    object-fit: contain;
+}
+.cat_text {
+    position: absolute;
+    bottom: 30%;
+    background-color: rgba(0, 0, 0, 0.5);
+    color: #FFFFFF;
+    text-align: center;
+    font-family: 'felix_titlingregular';
+    margin: 0;
+    padding: 5px;
+}

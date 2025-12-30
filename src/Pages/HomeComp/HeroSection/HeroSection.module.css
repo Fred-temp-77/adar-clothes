@@ -1,0 +1,152 @@
+.logoimg {
+    width: 500px;
+    height: 500px;
+    object-fit: contain;
+}
+
+.header {
+    display: flex;
+    flex: 1;
+    justify-content: space-evenly;
+    height: 500px;
+    width: 100dvw;
+    box-shadow: 0px 2px 10px 5px #1a1a1a8b;
+}
+
+.side1 {
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+    background-color: #ffffff;
+    color: #A3CBFF;
+    padding: 20px 50px 20px 20px;
+    justify-content: center;
+    align-items: center;
+    z-index: 2;
+    width: 100%;
+}
+/* .h1 {
+    font-size: 110px;
+    font-family: 'qumpellkano12regular';
+    text-shadow: #1a1a1a -10px 10px;
+    text-align: center;
+}
+.subtext {
+    font-size: 20px;
+    font-family: 'felix_titlingregular';
+    text-shadow: #1a1a1a -3px 3px;
+    text-align: center;
+} */
+.side2 {
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+    background-color: #DD9292;
+    background-image: url(../../../assets/images/circlesss.png);
+    background-size: contain;
+    z-index: 1;
+    width: 100%;
+}
+
+.slide {
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+}
+
+/*Slide show*/
+.slideshowcontainer {
+    /* max-width: 500px; */
+    position: relative;
+    margin: auto;
+}
+
+/* Hide the images by default */
+.mySlides {
+    display: none;
+}
+
+.img1 {
+    height: 400px;
+}
+
+/* Next & previous buttons */
+.prev, .next {
+    cursor: pointer;
+    position: absolute;
+    top: 50%;
+    width: auto;
+    margin-top: -22px;
+    padding: 16px;
+    color: white;
+    font-weight: bold;
+    font-size: 18px;
+    transition: 0.6s ease;
+    border-radius: 0 3px 3px 0;
+    user-select: none;
+    text-decoration:none;
+    background-color: rgba(0,0,0,0.4);
+}
+
+/* Position the "next button" to the right */
+.next {
+    right: 0;
+    border-radius: 3px 0 0 3px;
+}
+
+/* On hover, add a black background color with a little bit see-through */
+.prev:hover, .next:hover {
+    background-color: rgba(0,0,0,0.8);
+}
+/* The dots/bullets/indicators */
+.dot {
+    cursor: pointer;
+    height: 15px;
+    width: 15px;
+    margin: 0 2px;
+    background-color: deeppink;
+    border-radius: 50%;
+    display: flex;
+    transition: background-color 0.6s ease;
+}
+.dots {
+    display: flex;
+    justify-content: center;
+    padding: 10px;
+}
+
+.active, .dot:hover {
+    background-color: lightpink;
+}
+
+/* Fading animation */
+.fade-in {
+    animation-name: fade-in;
+    animation-duration: 3s;
+}
+
+@keyframes fade-in {
+    from {
+        opacity: .4
+    }
+
+    to {
+        opacity: 1
+    }
+}
+
+.slide-out {
+    animation-name: slide-out;
+    animation-duration: 3s;
+    animation-delay: 4s;
+}
+
+@keyframes slide-out {
+    from {
+        transform: translateX(0);
+    }
+
+    to {
+        transform: translateX(-450px);
+    }
+}

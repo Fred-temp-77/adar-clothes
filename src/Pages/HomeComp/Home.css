@@ -1,0 +1,41 @@
+.homeContainer {
+    display: flex;
+    flex-direction: column;
+    max-width: 100%;
+}
+.info_bar {
+    height: 25px;
+    background-color: #000000;
+}
+
+.info {
+    font-size: 17px;
+    color: #ffffff;
+    font-family: "felix_titlingregular";
+}
+.heroo {
+    display: flex;
+    /* height: 100dvh; */
+    width: 100%;
+    /* overflow: hidden; */
+    /* margin-top: 105px; */
+}
+.sideB {
+    flex-shrink: 0;
+}
+.bod {
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+}
+
+.collectss {
+    margin-top: 100px;
+    width: 100%;
+    font-family: 'felix_titlingregular';
+}
+
+.latests {
+    width: 100%;
+    font-family: 'felix_titlingregular';
+}
